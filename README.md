@@ -89,6 +89,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Lecto Agentic Access](https://apis.io/agentic-access/lecto-ai/lecto-ai-agentic-access/)
 
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [account_info](https://apis.io/schemas/lecto-ai/lecto-ai-account-info/)
+- [json_post_request](https://apis.io/schemas/lecto-ai/lecto-ai-json-post-request/)
+- [json_response](https://apis.io/schemas/lecto-ai/lecto-ai-json-response/)
+- [supported_languages](https://apis.io/schemas/lecto-ai/lecto-ai-supported-languages/)
+- [text_detect_request](https://apis.io/schemas/lecto-ai/lecto-ai-text-detect-request/)
+- [text_detect_response](https://apis.io/schemas/lecto-ai/lecto-ai-text-detect-response/)
+- [text_post_request](https://apis.io/schemas/lecto-ai/lecto-ai-text-post-request/)
+- [text_response](https://apis.io/schemas/lecto-ai/lecto-ai-text-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lecto Ai Context](https://apis.io/jsonld/lecto-ai/lecto-ai-context/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -119,32 +138,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.2** — developing · rubric 0.27.0 · scored 2026-12-15
+**Kin Score 39.7** — developing · rubric 0.27.0 · scored 2026-12-15
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 46.5 |
-| Contract governance | 79.1 |
+| Contract quality | 63.2 |
+| Contract governance | 22.0 |
 | Operational transparency | 15.8 |
-| Developer ergonomics | 30.2 |
-| Access clarity | 28.4 |
+| Developer ergonomics | 32.7 |
+| Access clarity | 31.6 |
 
-**Agent readiness 38.3** — agent-ready
+**Agent readiness 28.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
